@@ -1,0 +1,30 @@
+{
+  "name": "resume-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "dev:cloudflare": "pnpm build && wrangler dev",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "sample:latex": "vite build --ssr scripts/export-demo.ts --outDir tmp/sample-script && node tmp/sample-script/export-demo.js",
+    "preview": "vite preview --host 127.0.0.1",
+    "deploy": "pnpm build && wrangler deploy"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "lucide-react": "^0.561.0",
+    "pdfjs-dist": "^6.2.108",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "vitest": "^4.0.15",
+    "wrangler": "4.125.0"
+  }
+}

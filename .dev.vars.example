@@ -1,0 +1,4 @@
+MODEL_BASE_URL=https://api.openai.com/v1
+MODEL_NAME=
+MODEL_API_KEY=
+ALLOW_SHARED_MODEL_KEY=false
